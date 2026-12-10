@@ -17,6 +17,9 @@ full `SKILL.md` when a task matches. `/skill:<name>` forces one.
 | `wattson-vault-runtime` | build/run/inspect the Obsidian vault-runtime container |
 | `wattson-digest` | run digests, the digest watcher, backup push-check, proposal review |
 
+Olares conventions shared with the other repos live in bigrock's
+`.agents/skills/bigrock-olares-conventions`.
+
 Rules every skill follows:
 
 - No secrets in this repo or in these skills. Config lives in Olares app
